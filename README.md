@@ -1,6 +1,6 @@
 # DESFIO QA - BEEDOO 2026
 
-## 📌 Descrição
+## Descrição
 
 Este repositório contém os **casos de teste e bug reports** realizados para validar o funcionamento de um sistema de **cadastro e gerenciamento de cursos**.
 
@@ -15,7 +15,7 @@ O objetivo dos testes foi verificar:
 
 ---
 
-# 🔎 Escopo dos Testes
+# Escopo dos Testes
 
 Foram realizados testes nas seguintes funcionalidades:
 
@@ -30,18 +30,18 @@ Foram realizados testes nas seguintes funcionalidades:
 
 ---
 
-# 📄 Documentação de Testes
+# Documentação de Testes
 
 Os artefatos de teste podem ser acessados nos links abaixo:
 
-- 📋 **Casos de Teste**  
+- **Casos de Teste**  
 https://docs.google.com/spreadsheets/d/1oHTeQQvlKGf4fUmketFyzkdLkGATZRDj2qEbvtuavOw/edit?gid=0#gid=0
-- 🐞 **Bug Reports**  
+- **Bug Reports**  
 https://docs.google.com/spreadsheets/d/1oHTeQQvlKGf4fUmketFyzkdLkGATZRDj2qEbvtuavOw/edit?gid=2034009397#gid=2034009397
 
 ---
 
-# 🐞 Bugs Encontrados
+# Bugs Encontrados
 
 Durante a execução dos testes foram identificados **6 bugs**.
 
@@ -56,7 +56,7 @@ Durante a execução dos testes foram identificados **6 bugs**.
 
 ---
 
-# 📷 Evidências
+# Evidências
 
 As evidências dos testes (imagens ou vídeos) estão disponíveis diretamente nos **Bug Reports**.
 
